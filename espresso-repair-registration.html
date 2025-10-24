@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ثبت نام دوره تخصصی تعمیر دستگاه اسپرسو</title>
+  <meta name="description" content="ثبت‌نام دوره تخصصی یادگیری تعمیر دستگاه اسپرسو؛ از پایه تا حرفه‌ای، همراه با کار عملی و پشتیبانی مربی." />
+  <meta property="og:title" content="ثبت نام دوره تخصصی تعمیر دستگاه اسپرسو" />
+  <meta property="og:description" content="ظرفیت محدود؛ ثبت‌نام آنلاین با امکان انتخاب زمان ترجیحی و بسته‌های متنوع آموزشی." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#5c3a21" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="espresso-course.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="badge">ظرفیت محدود</div>
+        <h1>ثبت نام دوره تخصصی تعمیر دستگاه اسپرسو</h1>
+        <p class="subtitle">
+          از صفر تا تسلط؛ یادگیری اصول عیب‌یابی، سرویس و تعمیر حرفه‌ای دستگاه‌های اسپرسو به‌صورت عملی.
+        </p>
+        <ul class="features">
+          <li>کار عملی روی دستگاه‌های واقعی</li>
+          <li>پشتیبانی و منتورینگ مربی</li>
+          <li>ارائه سرفصل به‌روز و کاربردی</li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="grid">
+      <section class="card">
+        <h2>فرم ثبت نام</h2>
+
+        <div id="errorSummary" class="error-summary" role="alert" aria-live="polite" hidden>
+          <strong>لطفاً موارد زیر را بررسی کنید:</strong>
+          <ul id="errorList"></ul>
+        </div>
+
+        <form id="registrationForm" novalidate>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="fullName">نام و نام خانوادگی<span class="req">*</span></label>
+              <input id="fullName" name="fullName" type="text" autocomplete="name" placeholder="مثلاً: علی رضایی" required />
+              <p id="error-fullName" class="field-error" hidden></p>
+            </div>
+
+            <div class="form-field">
+              <label for="mobile">شماره موبایل<span class="req">*</span></label>
+              <input id="mobile" name="mobile" type="tel" inputmode="tel" placeholder="09123456789" required />
+              <p id="error-mobile" class="field-error" hidden></p>
+            </div>
+
+            <div class="form-field">
+              <label for="email">ایمیل <span class="muted">(اختیاری)</span></label>
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" />
+              <p id="error-email" class="field-error" hidden></p>
+            </div>
+
+            <div class="form-field">
+              <label for="city">شهر<span class="req">*</span></label>
+              <input id="city" name="city" type="text" placeholder="مثلاً: تهران" required />
+              <p id="error-city" class="field-error" hidden></p>
+            </div>
+
+            <div class="form-field">
+              <label for="experience">سطح تجربه<span class="req">*</span></label>
+              <select id="experience" name="experience" required>
+                <option value="">انتخاب کنید…</option>
+                <option value="beginner">مبتدی</option>
+                <option value="intermediate">نیمه‌حرفه‌ای</option>
+                <option value="advanced">حرفه‌ای</option>
+              </select>
+              <p id="error-experience" class="field-error" hidden></p>
+            </div>
+
+            <div class="form-field">
+              <label for="preferredTime">زمان ترجیحی<span class="req">*</span></label>
+              <select id="preferredTime" name="preferredTime" required>
+                <option value="">انتخاب کنید…</option>
+                <option value="morning">صبح</option>
+                <option value="afternoon">عصر</option>
+                <option value="weekend">آخر هفته</option>
+              </select>
+              <p id="error-preferredTime" class="field-error" hidden></p>
+            </div>
+
+            <div class="form-field">
+              <label for="preferredDate">تاریخ شروع مدنظر <span class="muted">(اختیاری)</span></label>
+              <input id="preferredDate" name="preferredDate" type="date" />
+              <p id="error-preferredDate" class="field-error" hidden></p>
+            </div>
+
+            <div class="form-field full">
+              <span class="field-label">بسته دوره<span class="req">*</span></span>
+              <div class="package-grid" role="radiogroup" aria-label="انتخاب بسته دوره">
+                <label class="package-card">
+                  <input type="radio" name="package" value="basic" data-price="6900000" />
+                  <div class="package-body">
+                    <div class="package-title">پایه</div>
+                    <div class="package-desc">۳ روز — مبانی، سرویس و عیب‌یابی</div>
+                    <div class="package-price" data-price-label>۶٬۹۰۰٬۰۰۰ تومان</div>
+                  </div>
+                </label>
+                <label class="package-card">
+                  <input type="radio" name="package" value="pro" data-price="9900000" />
+                  <div class="package-body">
+                    <div class="package-title">حرفه‌ای</div>
+                    <div class="package-desc">۵ روز + کار عملی</div>
+                    <div class="package-price" data-price-label>۹٬۹۰۰٬۰۰۰ تومان</div>
+                  </div>
+                </label>
+                <label class="package-card">
+                  <input type="radio" name="package" value="master" data-price="14900000" />
+                  <div class="package-body">
+                    <div class="package-title">مستر</div>
+                    <div class="package-desc">۸ روز + کارآموزی کارگاهی</div>
+                    <div class="package-price" data-price-label>۱۴٬۹۰۰٬۰۰۰ تومان</div>
+                  </div>
+                </label>
+              </div>
+              <p id="error-package" class="field-error" hidden></p>
+            </div>
+
+            <div class="form-field full">
+              <label for="referrer">نحوه آشنایی</label>
+              <select id="referrer" name="referrer">
+                <option value="">انتخاب کنید…</option>
+                <option value="search">جستجو در اینترنت</option>
+                <option value="instagram">اینستاگرام</option>
+                <option value="friend">معرفی دوستان</option>
+                <option value="cafe">کافه/کارگاه</option>
+                <option value="other">سایر</option>
+              </select>
+              <p id="error-referrer" class="field-error" hidden></p>
+            </div>
+
+            <div class="form-field full">
+              <label for="notes">توضیحات <span class="muted">(اختیاری)</span></label>
+              <textarea id="notes" name="notes" rows="4" placeholder="اگر نکته‌ای دارید اینجا بنویسید…"></textarea>
+              <p id="error-notes" class="field-error" hidden></p>
+            </div>
+
+            <div class="form-field full terms">
+              <label class="checkbox">
+                <input id="agree" name="agree" type="checkbox" required />
+                <span>قوانین و شرایط را می‌پذیرم</span>
+              </label>
+              <a href="#" class="terms-link" target="_blank" rel="noopener">مشاهده قوانین</a>
+              <p id="error-agree" class="field-error" hidden></p>
+            </div>
+          </div>
+
+          <div class="actions">
+            <button id="submitBtn" type="submit" class="btn primary">
+              <span class="btn-text">ارسال درخواست ثبت‌نام</span>
+              <span class="spinner" aria-hidden="true"></span>
+            </button>
+            <button id="saveDraftBtn" type="button" class="btn ghost">ذخیره پیش‌نویس</button>
+            <button id="clearFormBtn" type="button" class="btn ghost danger">پاک کردن فرم</button>
+          </div>
+
+          <p class="privacy muted">اطلاعات شما صرفاً برای تماس و هماهنگی دوره استفاده می‌شود.</p>
+        </form>
+      </section>
+
+      <aside class="card side">
+        <h3>سرفصل‌ها و مزایا</h3>
+        <ul class="checklist">
+          <li>آشنایی با ساختار دستگاه‌های اسپرسو</li>
+          <li>سرویس دوره‌ای و نگهداری پیشگیرانه</li>
+          <li>عیب‌یابی رایج: گرمایش، پمپ، بویلر، نشتی</li>
+          <li>کالیبراسیون و تنظیمات PID/OPV</li>
+          <li>نکات ایمنی و ابزارشناسی</li>
+          <li>مدیریت قطعات یدکی و هزینه‌ها</li>
+        </ul>
+        <div class="info">
+          <div>محل برگزاری: تهران (امکان برگزاری در شهرهای دیگر با هماهنگی)</div>
+          <div>گواهی پایان دوره: دارد</div>
+          <div>پشتیبانی: ۳۰ روز پس از اتمام دوره</div>
+        </div>
+      </aside>
+    </div>
+
+    <section id="successSection" class="card success" hidden aria-live="polite">
+      <h2>ثبت نام شما با موفقیت ثبت شد!</h2>
+      <p>متشکریم. به‌زودی برای هماهنگی با شما تماس می‌گیریم.</p>
+      <div class="success-details">
+        <div><strong>کد پیگیری:</strong> <span id="trackingCode"></span></div>
+        <div id="summary"></div>
+      </div>
+      <div class="actions">
+        <button id="editInfoBtn" class="btn">ویرایش اطلاعات</button>
+        <button id="printBtn" class="btn ghost">چاپ/ذخیره PDF</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div>سوال دارید؟ تماس: <a href="tel:+989121234567">۰۹۱۲۱۲۳۴۵۶۷</a> — <a href="mailto:academy@example.com">academy@example.com</a></div>
+    </div>
+  </footer>
+
+  <script src="espresso-course.js" defer></script>
+</body>
+</html>
